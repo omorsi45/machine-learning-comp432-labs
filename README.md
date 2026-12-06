@@ -1,6 +1,12 @@
+<div align="center">
+
 # COMP 432 – Machine Learning Labs (Concordia University)
 
-This repository contains my lab work for COMP 432 (Machine Learning) at Concordia University.
+**This repository contains my lab work for COMP 432 (Machine Learning) at Concordia University.**
+
+</div>
+
+---
 
 ## Structure
 
